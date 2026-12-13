@@ -1,6 +1,14 @@
+# Direct runtime dependencies for Grasp Trainer (Python 3.11).
+# Install with python -m pip install -r requirements.txt
+
+# Physics simulation and pose calculations (pybullet includes pybullet_data)
 pybullet
 numpy
+
+# Grasp records, preprocessing and classification
 pandas
 scikit-learn
-matplotlib
+
+# Desktop interface, 3D grasp plots and confusion matrices
 PyQt6
+matplotlib
