@@ -18,7 +18,7 @@ choice of grippers, and trains a classifier that predicts whether a grasp
 will hold.</p>
 <p>COMP0213 Object-Oriented Programming for Robotics and AI, coursework
 2026/27.</p>
-<p><b>Developers:</b> (add the names of your group members here)</p>"""
+<p><b>Developers:</b> Zhicheng Xia, Yicheng Ma, Jiaxuan Fu and Jierui Zhang</p>"""
 FAQ = """<p><b>How do I log in?</b><br>Choose Login on the main menu. If
 you have no account yet, enter a username and a password of at least 8
 characters and press Create account. The first account created is the
