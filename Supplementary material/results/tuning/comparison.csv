@@ -1,0 +1,13 @@
+run,gripper,object,model,preset,tuned,delta_pp
+1,PR2 gripper,Cube,Random forest,0.795,0.775,-2.0
+1,PR2 gripper,Cube,SVM,0.745,0.72,-2.5
+1,PR2 gripper,Cube,k-nearest neighbours,0.71,0.68,-3.0
+2,PR2 gripper,Cylinder,Random forest,0.775,0.775,0.0
+2,PR2 gripper,Cylinder,SVM,0.82,0.775,-4.5
+2,PR2 gripper,Cylinder,k-nearest neighbours,0.66,0.69,3.0
+3,Three-finger hand,Cylinder,Random forest,0.73,0.73,0.0
+3,Three-finger hand,Cylinder,SVM,0.71,0.715,0.5
+3,Three-finger hand,Cylinder,k-nearest neighbours,0.65,0.585,-6.5
+4,Three-finger hand,Cube,Random forest,0.835,0.815,-2.0
+4,Three-finger hand,Cube,SVM,0.8,0.79,-1.0
+4,Three-finger hand,Cube,k-nearest neighbours,0.715,0.745,3.0

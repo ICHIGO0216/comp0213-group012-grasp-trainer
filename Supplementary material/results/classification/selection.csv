@@ -1,0 +1,5 @@
+run,gripper,object,Random forest,SVM,k-nearest neighbours,selected
+1,PR2 gripper,Cube,0.795,0.745,0.71,Random forest
+2,PR2 gripper,Cylinder,0.775,0.82,0.66,SVM
+3,Three-finger hand,Cylinder,0.73,0.71,0.65,Random forest
+4,Three-finger hand,Cube,0.835,0.8,0.715,Random forest

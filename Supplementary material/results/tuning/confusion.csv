@@ -1,0 +1,5 @@
+run,gripper,object,model,TN,FP,FN,TP,accuracy
+1,PR2 gripper,Cube,Random forest,5,0,1,4,0.9
+2,PR2 gripper,Cylinder,Random forest,4,1,2,3,0.7
+3,Three-finger hand,Cylinder,Random forest,4,1,2,3,0.7
+4,Three-finger hand,Cube,Random forest,3,2,0,5,0.8

@@ -1,0 +1,5 @@
+run,gripper,object,model,params,training_size,inner_accuracy
+1,PR2 gripper,Cube,Random forest,"{""n_estimators"": 100}",200,0.79
+2,PR2 gripper,Cylinder,Random forest,"{""n_estimators"": 200}",200,0.78
+3,Three-finger hand,Cylinder,Random forest,"{""n_estimators"": 50}",200,0.73
+4,Three-finger hand,Cube,Random forest,"{""n_estimators"": 200}",200,0.805

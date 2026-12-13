@@ -1,0 +1,9 @@
+# Section IV and the sampling checks (Python 3.11, no desktop GUI required)
+numpy
+scikit-learn
+pybullet
+matplotlib
+
+# Additional dependencies for Figures 3 and 4
+Pillow
+reportlab
