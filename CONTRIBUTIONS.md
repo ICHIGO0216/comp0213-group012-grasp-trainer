@@ -1,17 +1,10 @@
 # Team contributions
 
-## Planned workload
+Two members shared the Model layer. Jierui handled the physics simulation, and Jiaxuan handled learning and data storage. Yicheng connected the Model to the View and took responsibility for accounts and error handling. Zhicheng designed the user interface and plots.
 
-| Team member | Area | Planned responsibilities | Files |
+| Team member | Area | Main responsibilities | Files |
 | --- | --- | --- | --- |
-| Jierui Zhang | Model — simulation | Gripper and object classes, pose sampling, grasp execution, simulation assets and ground-truth labels | `model/simulation.py`, `assets/` |
-| Jiaxuan Fu | Model — learning and data | Classifier training and evaluation, application logic and database access | `model/learning.py`, `model/database.py`, `model/app_model.py` |
-| Yicheng Ma | Controller, accounts and errors | Request handling, background tasks, integration, user roles, password handling and exception classes | `controller/app_controller.py`, `main.py`, `model/users.py`, `model/errors.py` |
-| Zhicheng Xia | View | PyQt6 window, tabs, signals, input widgets and visualisation | `view/main_window.py` |
-
-## Work completed
-
-Add a row for each contribution. Include work done before the shared repository was created and identify it as such. Link relevant commits or pull requests where available. Record reviews, testing, experiments and report writing as well as implementation.
-
-| Contributor | Work completed | Evidence |
-| --- | --- | --- |
+| Jierui Zhang | Model — simulation | Modelled the grippers and objects, sampled grasp poses and implemented the PyBullet lift test that labels each grasp. | `model/simulation.py`, `assets/` |
+| Jiaxuan Fu | Model — learning and data | Implemented classifier training and evaluation, managed SQLite storage and coordinated data collection and model testing through AppModel. | `model/learning.py`, `model/database.py`, `model/app_model.py` |
+| Yicheng Ma | Controller, accounts and errors | Set up the shared repository, connected interface signals to Model operations, managed background tasks and implemented authentication, access control and application exceptions. | `controller/app_controller.py`, `main.py`, `model/users.py`, `model/errors.py` |
+| Zhicheng Xia | View | Built the PyQt6 window, input controls and progress display, and visualised grasp poses and classification results with Matplotlib. | `view/main_window.py` |
